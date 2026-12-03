@@ -1,0 +1,20 @@
+﻿Product Name,Category,Quantity,Unit Price (₹),Total Sale (₹),Sale Date,Product ID,Discount (₹),Rating,Notes,Profit
+Apple,Fruits,5,₹ 30.00,₹ 150.00,25-07-2025,PRD001,10,A,Apple - ₹150,profit
+Tomato,Vegetables,3,₹ 20.00,₹ 60.00,26-07-2025,PRD002,5,B,Fresh stock,loss
+Milk,Dairy,2,₹ 50.00,₹ 100.00,27-07-2025,PRD003,0,A,,profit
+Bread,Bakery,1,₹ 40.00,₹ 40.00,28-07-2025,PRD004,2,C,Contains gluten,loss
+Butter,Dairy,4,₹ 60.00,₹ 240.00,29-07-2025,PRD005,15,A,,profit
+Rice,Grains,10,₹ 80.00,₹ 800.00,30-07-2025,PRD006,50,B,Bulk order,profit
+Coffee,Beverages,1,₹ 120.00,₹ 120.00,31-07-2025,PRD007,10,A,Coffee - ₹120,profit
+Salt,Essentials,2,₹ 15.00,₹ 30.00,31-07-2025,PRD008,0,C,,loss
+Eggs,Dairy,12,₹ 6.00,₹ 72.00,31-07-2025,PRD009,5,B,Organic eggs,profit
+Tea,Beverages,3,₹ 25.00,₹ 75.00,31-07-2025,PRD010,3,A,Tea - ₹75,profit
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,sum of diary,18,,,,,,
+,,,sum of bevarages,4,,,,,,
+,,,,,,,,,,
+,,,,#NAME?,,,,,,

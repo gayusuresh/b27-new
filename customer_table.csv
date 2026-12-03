@@ -1,0 +1,21 @@
+Customer_ID,Customer_Name,Gender,Age,City,State,Join_Date,Total_Purchase_Amount_INR,Customer_Type
+1001,Arun Kumar,Male,28,Coimbatore,Tamil Nadu,2026-01-12,12500,Premium
+1002,Priya,Female,34,Chennai,Tamil Nadu,2026-01-18,8400,Regular
+1003,Rahul,Male,41,Bengaluru,Karnataka,2026-02-03,15600,Premium
+1004,Divya,Female,25,Madurai,Tamil Nadu,2026-02-14,5200,Regular
+1005,Karthik,Male,31,Hyderabad,Telangana,2026-02-20,9700,Regular
+1006,Meena,Female,38,Coimbatore,Tamil Nadu,2026-03-01,18200,Premium
+1007,Suresh,Male,45,Kochi,Kerala,2026-03-11,6300,Regular
+1008,Anitha,Female,29,Salem,Tamil Nadu,2026-03-19,11200,Premium
+1009,Vijay,Male,36,Chennai,Tamil Nadu,2026-04-02,7500,Regular
+1010,Lakshmi,Female,27,Bengaluru,Karnataka,2026-04-15,14300,Premium
+1011,Manoj,Male,33,Tiruppur,Tamil Nadu,2026-04-21,9100,Regular
+1012,Nandhini,Female,30,Erode,Tamil Nadu,2026-05-05,10800,Regular
+1013,Prakash,Male,52,Kochi,Kerala,2026-05-16,22100,Premium
+1014,Swathi,Female,24,Madurai,Tamil Nadu,2026-05-28,4800,Regular
+1015,Gokul,Male,39,Hyderabad,Telangana,2026-06-07,13400,Premium
+1016,Revathi,Female,42,Coimbatore,Tamil Nadu,2026-06-18,7900,Regular
+1017,Ajay,Male,26,Chennai,Tamil Nadu,2026-07-02,11600,Premium
+1018,Kavitha,Female,35,Salem,Tamil Nadu,2026-07-14,6800,Regular
+1019,Dinesh,Male,48,Bengaluru,Karnataka,2026-08-01,19500,Premium
+1020,Pavithra,Female,32,Tiruppur,Tamil Nadu,2026-08-12,10200,Regular
